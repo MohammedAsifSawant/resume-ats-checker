@@ -72,7 +72,7 @@ src/
 ## 👤 Author
 
 **Mohammed Asif Sawant**  
-your-email@example.com
+mohammedasifsawant93@gmail.com
 
 ---
 
